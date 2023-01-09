@@ -1,3 +1,3 @@
 # This is my Python Journal
-### [Syntax & Semantics](https://github.com/cbrew43/CS2613/wiki/Syntax-&-Semantics---Python)
-### [Supported Paradigms](https://github.com/cbrew43/CS2613/wiki/Supported-Paradigms---Python)
+#### [Syntax & Semantics](https://github.com/cbrew43/CS2613/wiki/Syntax-&-Semantics---Python)
+#### [Supported Paradigms](https://github.com/cbrew43/CS2613/wiki/Supported-Paradigms---Python)
