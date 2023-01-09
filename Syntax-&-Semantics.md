@@ -1,0 +1,1 @@
+## Some writing tips for Python
