@@ -1,4 +1,4 @@
-Welcome to the Connor's Journal wiki!
+## Welcome to Connor's Journal wiki!
 
 ### [Python](https://github.com/cbrew43/CS2613/wiki/Python)
 
