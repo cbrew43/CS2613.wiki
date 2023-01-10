@@ -1,9 +1,9 @@
 ## Some writing tips for Python
 
-1. When working on inheritance, the proper syntax follows this paradigm:
-> *Define the parent
-> *Add functions of the parent
-> *Override the outcome of the Parent Classes by defining a child with the parent as the object.
+1. When working on inheritance, the proper syntax follows this idiom:
+>* Define the parent
+>* Add functions of the parent
+>* Override the outcome of the Parent Classes by defining a child with the parent as the object.
 ```
 class Parent(object):
   def __init__(self, name):
