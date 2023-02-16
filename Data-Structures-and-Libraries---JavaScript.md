@@ -35,3 +35,14 @@ This will be of type POST to the designated API configuration.
 
 #### FileReader
 >The FileReader Data Structure will enable you to use predefined file I/O operations with an easy to use object oriented definition:
+```JavaScript
+const fs = require('fs/promises') //Read files with fs
+const f_data = await fs.readFile('file_name.txt', { encoding: 'utf8' });
+let languages = f_data.split('\n')
+for(let line in languages){
+  let current = languages[line].split('\t')
+  if(current[1] == lang){
+    return current[0].trim()
+  }
+}
+```
